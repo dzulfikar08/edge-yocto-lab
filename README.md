@@ -273,7 +273,7 @@ Log of all six boots: [docs/ab-test.log](docs/ab-test.log). Test output:
 | ptest (can-demo, 13 Rust tests) | PASS |
 | Layers → wrynose heads of 2026-11-11; kernel 6.18.52 → 6.18.59; openssl 3.5.9; headless `DISTRO_FEATURES` | built; libx11, libxcb, libxau, libxdmcp gone from the image |
 | CVE report, installed recipes | unpatched **703 → 157** (updates) **→ 133** (triage: 24 decisions, a zlib backport, a U-Boot config change); kernel 594 → 90 ([docs/cve/README.md](docs/cve/README.md)) |
-| QEMU patch for upstream | checkpatch clean, applies to QEMU master; **not sent** ([docs/upstream/](docs/upstream/)) |
+| QEMU patch for upstream | checkpatch clean, applies to QEMU master; **sent 2026-11-16, under review** ([docs/upstream/](docs/upstream/), [on lore](https://lore.kernel.org/qemu-devel/CAEmBMp=RoDSKfBByo75OshYN4vK3yRgPM++yJsewBSioOb6odw@mail.gmail.com/)) |
 
 ![testimage results](docs/images/testimage.png)
 
@@ -358,7 +358,7 @@ Details: [docs/build-journal.md](docs/build-journal.md).
 - [docs/can-bridge.md](docs/can-bridge.md): guest CAN ⇄ host vcan0, CAN Explorer
 - [docs/cve/README.md](docs/cve/README.md): CVE triage, before/after and every decision;
   [docs/cve/edge-image-summary.md](docs/cve/edge-image-summary.md): the report, summarised
-- [docs/upstream/](docs/upstream/): the QEMU patch, ready to send (not sent)
+- [docs/upstream/](docs/upstream/): the QEMU patch, sent to qemu-devel 2026-11-16 (under review)
 - [docs/next-steps.md](docs/next-steps.md): what is left (remote updates, recovery, real hardware, CVE triage)
 
 ## Pinned versions

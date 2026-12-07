@@ -1687,7 +1687,8 @@ was tested. oe-core requires two header lines in every patch it carries:
 - **`Upstream-Status:`** with one of `Pending` (not sent yet),
   `Submitted [where]`, `Backport [commit URL]` (taken from upstream),
   `Denied`, `Inappropriate [reason]` (e.g. `[oe-specific]`). Here:
-  `Pending [prepared for qemu-devel, not sent yet: docs/upstream/]`.
+  `Pending` while it was prepared, `Submitted [qemu-devel@nongnu.org,
+  2026-11-16]` once it was sent.
 - **`Signed-off-by:`**, the Developer Certificate of Origin: you certify
   you may submit this code under the project's licence.
 
@@ -1733,9 +1734,10 @@ own rules; QEMU's are in `docs/devel/submitting-a-patch.rst`:
   FlexCAN models but none for ctucan; one that enables the core and checks
   `FAULT_STATE` and `INT_STAT.FCSI` is the obvious follow-up.
 
-Everything needed is prepared in [docs/upstream/](upstream/README.md); it
-was deliberately **not sent**, because sending is a public act in your
-name that you decide on.
+Everything needed was prepared in [docs/upstream/](upstream/README.md)
+and checked before sending, because sending is a public act in your name.
+v1 went to qemu-devel on 2026-11-16 and is under review
+([on lore](https://lore.kernel.org/qemu-devel/CAEmBMp=RoDSKfBByo75OshYN4vK3yRgPM++yJsewBSioOb6odw@mail.gmail.com/)).
 
 ## 30. DISTRO_FEATURES: trimming a distro for a headless device
 
