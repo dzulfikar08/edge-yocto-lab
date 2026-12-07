@@ -1,0 +1,15 @@
+[package]
+name = "can-watch"
+version = "0.1.0"
+edition = "2024"
+description = "Host-side CAN monitor with DBC decoding, built on mt-can (CAN Explorer's CAN crate)"
+license = "MIT"
+publish = false
+
+# mt-can lives in the sibling voltrus-explorers checkout
+# (voltrus-explorers checked out next to this repo).
+[dependencies]
+mt-can = { path = "../../../voltrus-explorers/crates/mt-can" }
+tokio = { version = "1", features = ["macros", "rt", "time", "signal"] }
+
+[workspace]

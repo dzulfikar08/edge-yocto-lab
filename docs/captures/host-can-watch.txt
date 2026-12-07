@@ -1,0 +1,20 @@
+$ can-watch vcan0 docs/can-demo.dbc 6     # tools/can-watch, built with CARGO_TARGET_DIR on the build disk
+can-watch: vcan0 for 6s, DBC decoding on
+1794359898.777       101  [8]  69 00 00 00 48 42 54 31  EdgeHeartbeat Seq=105 Magic=827605576
+1794359898.777       321  [8]  48 4F 53 54 0E 01 00 00  HostPing Magic=1414745928 Count=270
+1794359899.278       321  [8]  48 4F 53 54 0F 01 00 00  HostPing Magic=1414745928 Count=271
+1794359899.778       101  [8]  6A 00 00 00 48 42 54 31  EdgeHeartbeat Seq=106 Magic=827605576
+1794359899.778       321  [8]  48 4F 53 54 10 01 00 00  HostPing Magic=1414745928 Count=272
+1794359900.279       321  [8]  48 4F 53 54 11 01 00 00  HostPing Magic=1414745928 Count=273
+1794359900.779       101  [8]  6B 00 00 00 48 42 54 31  EdgeHeartbeat Seq=107 Magic=827605576
+1794359900.879       321  [8]  48 4F 53 54 12 01 00 00  HostPing Magic=1414745928 Count=274
+1794359901.380       321  [8]  48 4F 53 54 13 01 00 00  HostPing Magic=1414745928 Count=275
+1794359901.780       101  [8]  6C 00 00 00 48 42 54 31  EdgeHeartbeat Seq=108 Magic=827605576
+1794359901.980       321  [8]  48 4F 53 54 14 01 00 00  HostPing Magic=1414745928 Count=276
+1794359902.481       321  [8]  48 4F 53 54 15 01 00 00  HostPing Magic=1414745928 Count=277
+1794359902.781       101  [8]  6D 00 00 00 48 42 54 31  EdgeHeartbeat Seq=109 Magic=827605576
+1794359902.982       321  [8]  48 4F 53 54 16 01 00 00  HostPing Magic=1414745928 Count=278
+1794359903.484       321  [8]  48 4F 53 54 17 01 00 00  HostPing Magic=1414745928 Count=279
+1794359903.782       101  [8]  6E 00 00 00 48 42 54 31  EdgeHeartbeat Seq=110 Magic=827605576
+1794359904.082       321  [8]  48 4F 53 54 18 01 00 00  HostPing Magic=1414745928 Count=280
+summary: 101=6 321=11
